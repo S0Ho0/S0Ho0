@@ -85,7 +85,8 @@ const profile = {
 
 <!-- LATEST-PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/S0Ho0/eden-eternal-horizon-vfs-tools"><img src="./assets/latest-repo-1.svg?v=20261202T141358Z" width="540" alt="eden-eternal-horizon-vfs-tools" /></a>
+  <a href="https://github.com/S0Ho0/cloudflare-turnstile-solver"><img src="./assets/latest-repo-1.svg?v=20261205T162110Z" width="540" alt="cloudflare-turnstile-solver" /></a>
+  <a href="https://github.com/S0Ho0/eden-eternal-horizon-vfs-tools"><img src="./assets/latest-repo-2.svg?v=20261202T141358Z" width="540" alt="eden-eternal-horizon-vfs-tools" /></a>
 </p>
 <!-- LATEST-PROJECTS:END -->
 
