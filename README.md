@@ -14,16 +14,16 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-<h2><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/user.svg" width="22" height="22" align="absmiddle" alt="About" />&nbsp; About Me</h2>
+<h2><img src="./assets/icons/user.svg" width="22" height="22" align="absmiddle" alt="About" />&nbsp; About Me</h2>
 
 <p>
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/code.svg" width="16" height="16" align="absmiddle" alt="Role" />&nbsp; <strong>Primary Role:</strong> Full-Stack Developer building resilient, cloud-scale web &amp; backend systems.<br/>
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/search.svg" width="16" height="16" align="absmiddle" alt="Focus" />&nbsp; <strong>Specializations:</strong> Reverse Engineering, Security Research, Systems &amp; Protocol Engineering.<br/>
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/terminal.svg" width="16" height="16" align="absmiddle" alt="Languages" />&nbsp; <strong>Core Languages:</strong> C, C++, Rust, Go, Python, TypeScript/JS, Assembly (x86/x64/ARM), Bash.<br/>
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/cpu.svg" width="16" height="16" align="absmiddle" alt="Hardware" />&nbsp; <strong>Hardware &amp; IoT:</strong> Arduino, Raspberry Pi, JTAG/SWD, Logic Analyzer, SDR.<br/>
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/zap.svg" width="16" height="16" align="absmiddle" alt="Motto" />&nbsp; <strong>Motto:</strong> <em>If it runs code, I can understand it — and build it better.</em>
+  <img src="./assets/icons/code.svg" width="16" height="16" align="absmiddle" alt="Role" />&nbsp; <strong>Primary Role:</strong> Full-Stack Developer building resilient, cloud-scale web &amp; backend systems.<br/>
+  <img src="./assets/icons/search.svg" width="16" height="16" align="absmiddle" alt="Focus" />&nbsp; <strong>Specializations:</strong> Reverse Engineering, Security Research, Systems &amp; Protocol Engineering.<br/>
+  <img src="./assets/icons/terminal.svg" width="16" height="16" align="absmiddle" alt="Languages" />&nbsp; <strong>Core Languages:</strong> C, C++, Rust, Go, Python, TypeScript/JS, Assembly (x86/x64/ARM), Bash.<br/>
+  <img src="./assets/icons/cpu.svg" width="16" height="16" align="absmiddle" alt="Hardware" />&nbsp; <strong>Hardware &amp; IoT:</strong> Arduino, Raspberry Pi, JTAG/SWD, Logic Analyzer, SDR.<br/>
+  <img src="./assets/icons/zap.svg" width="16" height="16" align="absmiddle" alt="Motto" />&nbsp; <strong>Motto:</strong> <em>If it runs code, I can understand it — and build it better.</em>
 </p>
 
 ```js
@@ -37,90 +37,90 @@ const profile = {
 };
 ```
 
-<img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-<h2><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/layers.svg" width="22" height="22" align="absmiddle" alt="Tech Stack" />&nbsp; Tech Stack &amp; Arsenal</h2>
+<h2><img src="./assets/icons/layers.svg" width="22" height="22" align="absmiddle" alt="Tech Stack" />&nbsp; Tech Stack &amp; Arsenal</h2>
 
 <div align="center">
 
-<h4><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/code.svg" width="18" height="18" align="absmiddle" alt="Languages" />&nbsp; Languages</h4>
+<h4><img src="./assets/icons/code.svg" width="18" height="18" align="absmiddle" alt="Languages" />&nbsp; Languages</h4>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,rust,go,python,js,ts,php,ruby,lua,bash,assembly&perline=6&theme=dark" alt="Languages" /></a>
 
-<h4><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/globe.svg" width="18" height="18" align="absmiddle" alt="Frontend" />&nbsp; Frontend &amp; Web</h4>
+<h4><img src="./assets/icons/globe.svg" width="18" height="18" align="absmiddle" alt="Frontend" />&nbsp; Frontend &amp; Web</h4>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,tailwind,bootstrap,sass&perline=4&theme=dark" alt="Frontend" /></a>
 
-<h4><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/server.svg" width="18" height="18" align="absmiddle" alt="Backend" />&nbsp; Backend &amp; Runtime</h4>
+<h4><img src="./assets/icons/server.svg" width="18" height="18" align="absmiddle" alt="Backend" />&nbsp; Backend &amp; Runtime</h4>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,graphql,nginx,bun&perline=4&theme=dark" alt="Backend" /></a>
 
-<h4><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/database.svg" width="18" height="18" align="absmiddle" alt="Databases" />&nbsp; Databases &amp; Caching</h4>
+<h4><img src="./assets/icons/database.svg" width="18" height="18" align="absmiddle" alt="Databases" />&nbsp; Databases &amp; Caching</h4>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,sqlite,supabase,firebase,dynamodb&perline=4&theme=dark" alt="Databases" /></a>
 
-<h4><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/cloud.svg" width="18" height="18" align="absmiddle" alt="Cloud" />&nbsp; Cloud, DevOps &amp; Infrastructure</h4>
+<h4><img src="./assets/icons/cloud.svg" width="18" height="18" align="absmiddle" alt="Cloud" />&nbsp; Cloud, DevOps &amp; Infrastructure</h4>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,linux,githubactions,cloudflare&perline=4&theme=dark" alt="Cloud &amp; DevOps" /></a>
 
-<h4><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/shield.svg" width="18" height="18" align="absmiddle" alt="Tools" />&nbsp; Security, RE &amp; Developer Tools</h4>
+<h4><img src="./assets/icons/shield.svg" width="18" height="18" align="absmiddle" alt="Tools" />&nbsp; Security, RE &amp; Developer Tools</h4>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=kali,powershell,vim,neovim,vscode,git,github,gitlab&perline=4&theme=dark" alt="Security &amp; Dev Tools" /></a>
 
-<h4><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/cpu.svg" width="18" height="18" align="absmiddle" alt="Hardware" />&nbsp; Hardware &amp; IoT</h4>
+<h4><img src="./assets/icons/cpu.svg" width="18" height="18" align="absmiddle" alt="Hardware" />&nbsp; Hardware &amp; IoT</h4>
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=4&theme=dark" alt="Hardware &amp; IoT" /></a>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-<h2><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/compass.svg" width="22" height="22" align="absmiddle" alt="Domains" />&nbsp; Expertise Domains</h2>
+<h2><img src="./assets/icons/compass.svg" width="22" height="22" align="absmiddle" alt="Domains" />&nbsp; Expertise Domains</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/domain-fullstack.svg" width="272" alt="Full-Stack Engineering" />
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/domain-re.svg" width="272" alt="Reverse Engineering" />
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/domain-security.svg" width="272" alt="Security Research" />
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/domain-systems.svg" width="272" alt="Protocol and Systems" />
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/domain-hardware.svg" width="272" alt="Hardware and IoT" />
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/domain-cloud.svg" width="272" alt="Cloud and DevOps" />
+  <img src="./assets/domain-fullstack.svg?v=2" width="272" alt="Full-Stack Engineering" />
+  <img src="./assets/domain-re.svg?v=2" width="272" alt="Reverse Engineering" />
+  <img src="./assets/domain-security.svg?v=2" width="272" alt="Security Research" />
+  <img src="./assets/domain-systems.svg?v=2" width="272" alt="Protocol and Systems" />
+  <img src="./assets/domain-hardware.svg?v=2" width="272" alt="Hardware and IoT" />
+  <img src="./assets/domain-cloud.svg?v=2" width="272" alt="Cloud and DevOps" />
 </p>
 
-<img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-<h2><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/folder.svg" width="22" height="22" align="absmiddle" alt="Projects" />&nbsp; Featured Project</h2>
+<h2><img src="./assets/icons/folder.svg" width="22" height="22" align="absmiddle" alt="Projects" />&nbsp; Latest Featured Projects</h2>
+
+<!-- LATEST-PROJECTS:START -->
+<p align="center">
+  <a href="https://github.com/S0Ho0/eden-eternal-horizon-vfs-tools"><img src="./assets/latest-repo-1.svg?v=20261202T141358Z" width="540" alt="eden-eternal-horizon-vfs-tools" /></a>
+</p>
+<!-- LATEST-PROJECTS:END -->
+
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
+
+<h2><img src="./assets/icons/terminal.svg" width="22" height="22" align="absmiddle" alt="Architecture" />&nbsp; Architecture &amp; Design Principles</h2>
 
 <p align="center">
-  <a href="https://github.com/S0Ho0/eden-eternal-horizon-vfs-tools">
-    <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/project-horizon.svg" width="540" alt="eden-eternal-horizon-vfs-tools" />
-  </a>
+  <img src="./assets/architecture.svg?v=2" width="540" alt="Engineering Workflow Pipeline" />
 </p>
 
-<img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/divider.svg" width="100%" alt="Divider" />
+> <img src="./assets/icons/zap.svg" width="16" height="16" align="absmiddle" alt="Efficiency" />&nbsp; **Efficiency Over Bloat** — Preferring lean native tooling, clean concurrency, and intentional network design over heavy abstractions.
+>
+> <img src="./assets/icons/refresh.svg" width="16" height="16" align="absmiddle" alt="Resilience" />&nbsp; **Resilience by Design** — Fault-tolerant distributed worker pools built for high-concurrency workloads with graceful degradation.
+>
+> <img src="./assets/icons/search.svg" width="16" height="16" align="absmiddle" alt="Precision" />&nbsp; **Precision Reverse Engineering** — Analyzing binary formats, PE metadata, and cryptographic pipelines down to the instruction level.
+>
+> <img src="./assets/icons/globe.svg" width="16" height="16" align="absmiddle" alt="Full-Stack" />&nbsp; **Full-Stack Mentality** — From responsive interfaces and resilient backends to silicon-level hardware analysis and cloud infrastructure.
 
-<h2><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/terminal.svg" width="22" height="22" align="absmiddle" alt="Architecture" />&nbsp; Architecture &amp; Design Principles</h2>
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
+
+<h2><img src="./assets/icons/activity.svg" width="22" height="22" align="absmiddle" alt="Metrics" />&nbsp; System Metrics &amp; Activity</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/architecture.svg" width="540" alt="Engineering Workflow Pipeline" />
-</p>
-
-> <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/zap.svg" width="16" height="16" align="absmiddle" alt="Efficiency" />&nbsp; **Efficiency Over Bloat** — Preferring lean native tooling, clean concurrency, and intentional network design over heavy abstractions.
->
-> <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/refresh.svg" width="16" height="16" align="absmiddle" alt="Resilience" />&nbsp; **Resilience by Design** — Fault-tolerant distributed worker pools built for high-concurrency workloads with graceful degradation.
->
-> <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/search.svg" width="16" height="16" align="absmiddle" alt="Precision" />&nbsp; **Precision Reverse Engineering** — Analyzing binary formats, PE metadata, and cryptographic pipelines down to the instruction level.
->
-> <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/globe.svg" width="16" height="16" align="absmiddle" alt="Full-Stack" />&nbsp; **Full-Stack Mentality** — From responsive interfaces and resilient backends to silicon-level hardware analysis and cloud infrastructure.
-
-<img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/divider.svg" width="100%" alt="Divider" />
-
-<h2><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/activity.svg" width="22" height="22" align="absmiddle" alt="Metrics" />&nbsp; System Metrics &amp; Activity</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/card-overview.svg" width="410" alt="System Overview" />
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/card-skills.svg" width="410" alt="Skills Index" />
+  <img src="./assets/card-overview.svg" width="410" alt="System Overview" />
+  <img src="./assets/card-skills.svg" width="410" alt="Skills Index" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=S0Ho0&theme=midnight-purple&hide_border=true&background=0d1117&ring=a855f7&fire=a855f7&currStreakLabel=a855f7&sideLabels=c9d1d9&dates=c9d1d9&stroke=a855f7" width="480" alt="GitHub Streak" />
 </p>
 
-<img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-<h2><img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/icons/git-branch.svg" width="22" height="22" align="absmiddle" alt="Contributions" />&nbsp; Contribution Graph</h2>
+<h2><img src="./assets/icons/git-branch.svg" width="22" height="22" align="absmiddle" alt="Contributions" />&nbsp; Contribution Graph</h2>
 
 <div align="center">
   <picture>
@@ -130,10 +130,10 @@ const profile = {
   </picture>
 </div>
 
-<img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/divider.svg" width="100%" alt="Divider" />
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/S0Ho0/S0Ho0/main/assets/quote-banner.svg" width="540" alt="Sajawal Nadeem Quote" />
+  <img src="./assets/quote-banner.svg?v=2" width="540" alt="Sajawal Nadeem Quote" />
 </p>
 
 <p align="center">
