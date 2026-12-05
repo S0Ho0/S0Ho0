@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 142" width="100%">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="pAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="536" height="138" rx="12" fill="url(#pBg)" stroke="#30363d" stroke-width="1.3"/>
+  <rect x="2" y="2" width="536" height="4" rx="2" fill="url(#pAccent)"/>
+  <rect x="20" y="22" width="34" height="34" rx="8" fill="#1f1635" stroke="#a855f7" stroke-opacity="0.5"/>
+  <g transform="translate(27, 29) scale(0.85)" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+  </g>
+  <text x="66" y="37" fill="#c084fc" font-family="Segoe UI, -apple-system, sans-serif" font-size="16" font-weight="700">S0Ho0 / eden-eternal-horizon-vfs-tools</text>
+  <text x="66" y="55" fill="#8b949e" font-family="Consolas, Monaco, monospace" font-size="11.5">PUBLIC REPOSITORY &#8226; CLICK TO OPEN</text>
+  <text x="20" y="84" fill="#e6edf3" font-family="Segoe UI, -apple-system, sans-serif" font-size="13.5">Runtime VFS key dumper (.pdata PE auto-resolver + Frida) &amp; multithreaded</text>
+  <text x="20" y="103" fill="#e6edf3" font-family="Segoe UI, -apple-system, sans-serif" font-size="13.5">EVF1 / EPK1 / EVFT unpacker (AES-256-GCM, HKDF-SHA256, DEFLATE).</text>
+  <rect x="20" y="114" width="84" height="18" rx="5" fill="#1f1635" stroke="#a855f7" stroke-opacity="0.4"/>
+  <text x="62" y="126.5" text-anchor="middle" fill="#c084fc" font-family="Consolas, monospace" font-size="10.5" font-weight="600">Python 3.10+</text>
+  <rect x="112" y="114" width="72" height="18" rx="5" fill="#172554" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="148" y="126.5" text-anchor="middle" fill="#7dd3fc" font-family="Consolas, monospace" font-size="10.5" font-weight="600">Frida 16+</text>
+  <rect x="192" y="114" width="96" height="18" rx="5" fill="#13221d" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="240" y="126.5" text-anchor="middle" fill="#6ee7b7" font-family="Consolas, monospace" font-size="10.5" font-weight="600">Windows x64</text>
+</svg>

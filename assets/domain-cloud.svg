@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 198" width="280" height="198">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 210" width="284" height="210">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
@@ -9,21 +9,21 @@
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="278" height="196" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
-  <rect x="1" y="1" width="278" height="4" rx="2" fill="url(#topBar)"/>
-  <rect x="16" y="18" width="32" height="32" rx="8" fill="#1f1635" stroke="#6366f1" stroke-opacity="0.45"/>
-  <g transform="translate(22, 24) scale(0.83)" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></g>
-  <text x="58" y="32" fill="#f0f6fc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700">Cloud & DevOps</text>
-  <rect x="58" y="39" width="128" height="16" rx="4" fill="#1f1635"/>
-  <text x="64" y="50.5" fill="#c084fc" font-family="Consolas, Monaco, monospace" font-size="9.5" font-weight="600">SCALE: DISTRIBUTED</text>
-  <line x1="16" y1="66" x2="264" y2="66" stroke="#21262d" stroke-width="1"/>
-  <circle cx="24" cy="82" r="2.5" fill="#6366f1"/>
-  <text x="34" y="86" fill="#e6edf3" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Containers</text>
-  <text x="34" y="101" fill="#8b949e" font-family="Consolas, Monaco, monospace" font-size="10.2">Docker / Kubernetes / Nginx / Linux</text>
-  <circle cx="24" cy="116" r="2.5" fill="#6366f1"/>
-  <text x="34" y="120" fill="#e6edf3" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Cloud</text>
-  <text x="34" y="135" fill="#8b949e" font-family="Consolas, Monaco, monospace" font-size="10.2">AWS / GCP / Azure / Cloudflare</text>
-  <circle cx="24" cy="150" r="2.5" fill="#6366f1"/>
-  <text x="34" y="154" fill="#e6edf3" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Automation</text>
-  <text x="34" y="169" fill="#8b949e" font-family="Consolas, Monaco, monospace" font-size="10.2">GitHub Actions / CI-CD / Observability</text>
+  <rect x="4" y="4" width="276" height="202" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="4" y="4" width="276" height="4" rx="2" fill="url(#topBar)"/>
+  <rect x="18" y="20" width="34" height="34" rx="8" fill="#1f1635" stroke="#6366f1" stroke-opacity="0.5"/>
+  <g transform="translate(25, 27) scale(0.83)" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></g>
+  <text x="62" y="35" fill="#f0f6fc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700">Cloud &amp; DevOps</text>
+  <rect x="62" y="42" width="136" height="17" rx="4" fill="#1f1635"/>
+  <text x="69" y="54" fill="#c084fc" font-family="Consolas, Monaco, monospace" font-size="9.8" font-weight="600">SCALE: DISTRIBUTED</text>
+  <line x1="18" y1="69" x2="266" y2="69" stroke="#21262d" stroke-width="1"/>
+  <circle cx="24" cy="86" r="2.8" fill="#6366f1"/>
+  <text x="35" y="90" fill="#f0f6fc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600">Containers</text>
+  <text x="35" y="106" fill="#9ca3af" font-family="Consolas, Monaco, monospace" font-size="10.8">Docker / Kubernetes / Nginx</text>
+  <circle cx="24" cy="123" r="2.8" fill="#6366f1"/>
+  <text x="35" y="127" fill="#f0f6fc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600">Cloud</text>
+  <text x="35" y="143" fill="#9ca3af" font-family="Consolas, Monaco, monospace" font-size="10.8">AWS / GCP / Azure / Cloudflare</text>
+  <circle cx="24" cy="160" r="2.8" fill="#6366f1"/>
+  <text x="35" y="164" fill="#f0f6fc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600">Automation</text>
+  <text x="35" y="180" fill="#9ca3af" font-family="Consolas, Monaco, monospace" font-size="10.8">GitHub Actions / CI-CD / Linux</text>
 </svg>
