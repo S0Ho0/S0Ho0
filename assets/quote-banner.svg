@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 156" width="100%">
+  <defs>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111320"/>
+      <stop offset="50%" stop-color="#18122b"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="qBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#6e40c9"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="677" height="153" rx="14" fill="url(#qBg)" stroke="url(#qBorder)" stroke-width="1.5"/>
+  <text x="36" y="54" fill="#a855f7" fill-opacity="0.45" font-family="Georgia, serif" font-size="52" font-weight="700">"</text>
+  <text x="340" y="54" text-anchor="middle" fill="#f0f6fc" font-family="Segoe UI, -apple-system, sans-serif" font-size="15.5" font-weight="600">Every system has a story written in its code.</text>
+  <text x="340" y="79" text-anchor="middle" fill="#c9d1d9" font-family="Segoe UI, -apple-system, sans-serif" font-size="14">I read those stories — in Assembly, in network packets, and in silicon traces.</text>
+  <text x="340" y="104" text-anchor="middle" fill="#c084fc" font-family="Segoe UI, -apple-system, sans-serif" font-size="14.5" font-weight="600">Then I write my own chapter.</text>
+  <text x="636" y="135" text-anchor="end" fill="#8b949e" font-family="Consolas, Monaco, monospace" font-size="12">— Sajawal Nadeem</text>
+</svg>
